@@ -1,0 +1,21 @@
+canonical_identifier: bkk:krp/KR3j0091/krp/v1/juan/8
+seq: 8
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 文昌雜録跋余自壬戊五月入省至乙丑八月罷每有所聞見私用編録嵗月寖久不覺滋多官在儀曹粗記故事今雜為六卷名曰文昌雜録或有謬誤覽者為校正焉南安龎元英題
+  hash: sha256:73f34ffdba54f317bb64d13122e0f93ec3340ad405db276bc54003df885fa507
+  markers:
+  - {type: page-break, offset: 0, content: '', id: KR3j0091_WYG_008-1a, image: WYG0862/WYG0862-0706a.png}
+metadata:
+  title: 文昌襍錄
+  edition:
+    short: krp
+  base_edition: WYG
+  date: '2015-08-24 23:22:50.570103'
+  juan_title: 跋
+  source:
+    repository: kanripo
+    path: KR3j0091/KR3j0091_008.txt
+hash: sha256:8c2636decbbfffeba1ae16be2d924be54c088cd79c1fd41db211e61ea04faca7
