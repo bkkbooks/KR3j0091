@@ -4,8 +4,8 @@ front:
   text: ''
   hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
 body:
-  text: 文昌雜録䟦余自壬戊五月入省至乙丑八月罷每有所聞見私用編録嵗月寖久不覺滋多官在儀曹粗記故事今雜為六卷名曰文昌雜録或有謬誤覽者為校正焉南安龎元英題
-  hash: sha256:1413fd16da2149aca190dd02a463dbbc3c5fba7fb26689b9288a02a0b1f1e432
+  text: 文昌雜録跋余自壬戊五月入省至乙丑八月罷每有所聞見私用編録嵗月寖久不覺滋多官在儀曹粗記故事今雜為六卷名曰文昌雜録或有謬誤覽者為校正焉南安龎元英題
+  hash: sha256:73f34ffdba54f317bb64d13122e0f93ec3340ad405db276bc54003df885fa507
   markers:
   - {type: page-break, offset: 0, content: '', id: KR3j0091_WYG_008-1a, image: WYG0862/WYG0862-0706a.png}
 metadata:
@@ -18,4 +18,4 @@ metadata:
   source:
     repository: kanripo
     path: KR3j0091/KR3j0091_008.txt
-hash: sha256:082537a46b6448e082b35aefc1bc87e2df7deb9657092a327350464a9d4d7479
+hash: sha256:8c2636decbbfffeba1ae16be2d924be54c088cd79c1fd41db211e61ea04faca7
