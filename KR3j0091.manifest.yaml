@@ -27,7 +27,7 @@ assets:
   - {seq: 4, filename: KR3j0091_004.yaml, hash: 'sha256:7fd10ffe3cc0bd989d871e21af909727d4b2f47bffe7459219700b0bd986160f'}
   - {seq: 5, filename: KR3j0091_005.yaml, hash: 'sha256:f75f3fe9f8a66af8a6116e54916bed1545cb4e4f74bf2d4650275a5dcab7cdc3'}
   - {seq: 6, filename: KR3j0091_006.yaml, hash: 'sha256:80d692b27b24cd0a81b0a5de79c457a821d6feef788c1ee76e1e086df9e56857'}
-  - {seq: 7, filename: KR3j0091_007.yaml, hash: 'sha256:783ad408080674b85cd429ff34b20830afb5645431de7077a7d786b33651b98d'}
+  - {seq: 7, filename: KR3j0091_007.yaml, hash: 'sha256:dcc6691972da672299b3fd5a372e485660d471fd18701893354888130166d393'}
   - {seq: 8, filename: KR3j0091_008.yaml, hash: 'sha256:8c2636decbbfffeba1ae16be2d924be54c088cd79c1fd41db211e61ea04faca7'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR3j0091_000.markers.yaml, hash: 'sha256:13088eee2113db918bca53014f775bc5ebab8e34ea6124186458e70192e30956'}
@@ -37,7 +37,7 @@ assets:
   - {seq: 4, role: markers, filename: assets/KR3j0091_004.markers.yaml, hash: 'sha256:e1a426eb3ed9c259dc250f25b61addd3aa022b521199a913b7478f0beb83c443'}
   - {seq: 5, role: markers, filename: assets/KR3j0091_005.markers.yaml, hash: 'sha256:f5729b60801eba3697da2c350987599d921738dbc90983f107f8600bd5d092dd'}
   - {seq: 6, role: markers, filename: assets/KR3j0091_006.markers.yaml, hash: 'sha256:9c80f03e50afd4e1afc832303a6221172a61fd379324becb9a77d023e77d24da'}
-  - {seq: 7, role: markers, filename: assets/KR3j0091_007.markers.yaml, hash: 'sha256:586e80c49a3fc1c2656d1e63deee5936c8a267a88a2929d5fff288fe8c3aba0d'}
+  - {seq: 7, role: markers, filename: assets/KR3j0091_007.markers.yaml, hash: 'sha256:902ca078e12f26f8d79e1e6c28d39a84b1a4a8146260c54abb467f923081e7f1'}
   - {seq: 8, role: markers, filename: assets/KR3j0091_008.markers.yaml, hash: 'sha256:861e919960cd41e6fa81e89f3888aca809fc0f92ec260fa70c32c2ca41d1a6ba'}
 table_of_contents:
 - ref:
@@ -125,8 +125,8 @@ table_of_contents:
     marker_id: KR3j0091_WYG_007-1a
     span:
     - body
-    - 0
-    - 330
+    - 308
+    - 638
   label: 補遺
   type: section
   level: 1
@@ -140,7 +140,7 @@ table_of_contents:
   label: 跋
   type: section
   level: 1
-hash: sha256:7c8804ee5f0d83087550f75ae953d472a0a1ee7f1ec6244ca4d4db0ace8c55c9
+hash: sha256:f800690c45f4bf44a0d2ac83f71d8001da04b6d39cb93bf80ca08d4ed3570faa
 mappings:
 - canonical_identifier: bkk:mapping/variant-fold-v1
   hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20

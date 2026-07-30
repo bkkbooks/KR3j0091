@@ -24,7 +24,7 @@ assets:
   - {seq: 4, filename: KR3j0091_004-WYG.yaml, hash: 'sha256:7fb7d43b2761859b6ecefc19ac5ff079ba202d937da45150592ffd047b8fd899'}
   - {seq: 5, filename: KR3j0091_005-WYG.yaml, hash: 'sha256:b2b52442579fa338d7ef44e0b03338e28299733c6b5885714b4ba8ef1ff49247'}
   - {seq: 6, filename: KR3j0091_006-WYG.yaml, hash: 'sha256:1f9a03e8b1a1cb759e132cd5e5bc23f7e748b4b19d5bf45dd8ac710db92a273d'}
-  - {seq: 7, filename: KR3j0091_007-WYG.yaml, hash: 'sha256:146ed4207f621c123a625e6029f83048271527fe59aff20e4142909dabad64b1'}
+  - {seq: 7, filename: KR3j0091_007-WYG.yaml, hash: 'sha256:697710d474d842032eadd67cbc0e08e76483d7c0cf6665f4743984941bfc6510'}
   - {seq: 8, filename: KR3j0091_008-WYG.yaml, hash: 'sha256:b3dab2f56293abcb6f23d5d98c4b6af6198a408113a77cad402e92070a544851'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR3j0091_000-WYG.markers.yaml, hash: 'sha256:940423c4c554f1f9f5fe9609cac012ef7a3f7c06102bb3804c0148b1bc70da60'}
@@ -34,7 +34,7 @@ assets:
   - {seq: 4, role: markers, filename: assets/KR3j0091_004-WYG.markers.yaml, hash: 'sha256:207981d2563d56be693d9803a3126fc8fb97c1e4cd0be7616d4ca6eba7c553c1'}
   - {seq: 5, role: markers, filename: assets/KR3j0091_005-WYG.markers.yaml, hash: 'sha256:560c38aee434a4b9a75cda0824bb01acc288dcda1f5566608293801e6e12bdfb'}
   - {seq: 6, role: markers, filename: assets/KR3j0091_006-WYG.markers.yaml, hash: 'sha256:a1f7041bac02d8b44ecc5c296e98ce34b49095fe096787fd72c69ac8d8aa145e'}
-  - {seq: 7, role: markers, filename: assets/KR3j0091_007-WYG.markers.yaml, hash: 'sha256:efb5019331dc8bb9ef0335f0d56cb8407640cf095c283b3fed2911cc1d09b6fe'}
+  - {seq: 7, role: markers, filename: assets/KR3j0091_007-WYG.markers.yaml, hash: 'sha256:dea7c9a7e340e39827efc42f7d0a5e9ed393e320f15871aac3e40098e7eca965'}
   - {seq: 8, role: markers, filename: assets/KR3j0091_008-WYG.markers.yaml, hash: 'sha256:885235a588a6943bdb47f8a04ca7b479c25a5d744dc4d92bcc7ab04a3f17158e'}
 table_of_contents:
 - ref:
@@ -122,8 +122,8 @@ table_of_contents:
     marker_id: KR3j0091_WYG_007-1a
     span:
     - body
-    - 0
-    - 330
+    - 308
+    - 638
   label: 補遺
   type: section
   level: 1
@@ -137,4 +137,4 @@ table_of_contents:
   label: 跋
   type: section
   level: 1
-hash: sha256:9bae265a147c0c75a35a0b7dd0eb6f77b5fd8f487c2e3e6f60c14bff51006627
+hash: sha256:89cd7f7540786fd2cbe095e4f998ea40f9ee67fbbdbd51190c2177c5d935ba9e
